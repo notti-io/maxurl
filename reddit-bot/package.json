@@ -4,7 +4,7 @@
   "main": "bot.js",
   "dependencies": {
     "dotenv": "^5.0.1",
-    "iconv-lite": "^0.5.0",
+    "iconv-lite": "^0.6.3",
     "js-yaml": "^3.13.1",
     "mongodb": "^3.7.4",
     "node-cache": "^4.2.0",
